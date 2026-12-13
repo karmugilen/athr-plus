@@ -6,6 +6,9 @@
 
 <p align="center"><b>An independent companion app and home-screen widget for your electric scooter.</b></p>
 
+> [!WARNING]
+> **Project Discontinued:** Ather has patched the API used by this app, so login no longer works. This project has been dropped and is no longer maintained. Thank you to everyone who tried and supported it.
+
 ## Download and update
 
 **[Download the latest release](https://github.com/karmugilen/athr-plus/releases/latest)** · **[v1.1.17 release notes](https://github.com/karmugilen/athr-plus/releases/tag/v1.1.17)**
